@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Player
+  - Finish
+  - Hazard
+  - Checkpoint
+  - SpawnPoint
+  - Crate
+  - Platform
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - Ground
+  - Obstacle
+  - Hazard
+  - PhysicsObject
+  - Finish
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 1000
+    locked: 0
+  - name: Midground
+    uniqueID: 1137
+    locked: 0
+  - name: Main
+    uniqueID: 1274
+    locked: 0
+  - name: Player
+    uniqueID: 1411
+    locked: 0
+  - name: Hazards
+    uniqueID: 1548
+    locked: 0
+  - name: Foreground
+    uniqueID: 1685
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  m_MigratedRenderPipelines: []
